@@ -1,0 +1,20 @@
+# Build output created by src/build.ps1
+src/built/
+src/kernel32_32.a
+
+# Runtime/build artifacts that must never be committed
+*.log
+*.dmp
+*.tmp
+*.bak
+RE6FpsUnlock.log
+dxvk.conf
+__pycache__/
+*.pyc
+
+# Local/editor files
+.vs/
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
