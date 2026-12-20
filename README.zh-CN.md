@@ -111,7 +111,6 @@ powershell -ExecutionPolicy Bypass -File .\scripts\uninstall.ps1 -GameDir "X:\St
 .
 ├─ README.md                  英文说明
 ├─ README.zh-CN.md            中文说明
-├─ HANDOFF.md                 项目交接／发布检查清单
 ├─ LICENSE                    GPL-3.0
 ├─ .gitignore
 ├─ dist/
